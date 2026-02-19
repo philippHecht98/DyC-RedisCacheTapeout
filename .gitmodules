@@ -1,0 +1,6 @@
+[submodule "DyC-RedisCacheLibrelane"]
+	path = DyC-RedisCacheLibrelane
+	url = https://github.com/philippHecht98/DyC-RedisCacheLibrelane.git
+[submodule "croc"]
+	path = croc
+	url = https://github.com/pulp-platform/croc.git
